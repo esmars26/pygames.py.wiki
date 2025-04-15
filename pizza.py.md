@@ -13,4 +13,4 @@ The game will ask you to make a pizza from the following ingredients:
 
 Enter in the ingredients to make the listed pizza.
 
-**Important: Do not use commas, only spaces to separate ingredients**
+**Important: Do not use commas, only spaces to separate ingredients.**
