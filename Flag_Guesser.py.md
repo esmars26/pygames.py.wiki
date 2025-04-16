@@ -1,6 +1,6 @@
 ## How to Play
 
-The game describe a country flag from the list:
+The game will describe a country flag from the list:
 
 * United States
 * Trinidad and Tobago
