@@ -15,6 +15,7 @@ When outside your house, the available commands are:
 * go inside
 * play with `{dog_name}`
 * let `{dog_name}` off the leash <br><br>
+
 **Important: Commands must be entered as listed.** <br>
 
 ***
