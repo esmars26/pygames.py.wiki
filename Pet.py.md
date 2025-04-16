@@ -10,6 +10,7 @@ When in your house, the available commands are:
   * let `{dog_name}` out of their crate
   * sleep
 ### Outside Actions
+When outside your house, the available commands are:
 * walk `{dog_name}`
 * go inside
 * play with `{dog_name}`
